@@ -1,7 +1,3 @@
-# **Artificer**
-
-A tool to inspect a single java library and report its contents.
-
 ## Concept
 Analyse any Java library and know exactly what it does contain on technical level.
 
