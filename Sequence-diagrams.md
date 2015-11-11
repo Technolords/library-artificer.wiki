@@ -1,1 +1,1 @@
-![](https://github.com/Technolords/techno-tools/blob/master/src/main/resources/design/sequence-analyser.png)
+![](https://github.com/Technolords/techno-tools/blob/master/artificer/src/main/resources/design/sequence-analyser.png)
