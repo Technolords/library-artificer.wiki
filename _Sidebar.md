@@ -1,0 +1,2 @@
+* Artificer
+  * Class diagram
