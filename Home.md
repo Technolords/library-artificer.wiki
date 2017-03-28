@@ -14,3 +14,7 @@ TODO
 ## Technical documentation
 TODO
 
+TODO:
+navigate over connections between classes (interactive class diagram)
+navigate over connections between sequences (same as above)
+
