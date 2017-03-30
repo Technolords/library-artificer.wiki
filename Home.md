@@ -18,3 +18,8 @@ TODO:
 navigate over connections between classes (interactive class diagram)
 navigate over connections between sequences (same as above)
 
+TODO:
+when generating class diagrams: use colors to highlight usage of annotations, for example:
+JAXB -> blue
+Json -> green
+JAXB + Json -> blue/green stripes?
