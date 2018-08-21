@@ -23,3 +23,6 @@ when generating class diagrams: use colors to highlight usage of annotations, fo
 JAXB -> blue
 Json -> green
 JAXB + Json -> blue/green stripes?
+
+TODO:
+research algo, force directed graph
