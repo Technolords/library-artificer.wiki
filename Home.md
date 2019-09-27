@@ -8,6 +8,10 @@ In addition, the analysis will also offer a clue of how the library can be used.
 ## Target
 Build a component that is capable of analysing a single Java library and writing an output (as report) in a well defined structure (XML format, validated against a XSD).
 
+# References
+TODO:
+- https://docs.oracle.com/javase/specs/jvms/se13/html/jvms-4.html
+
 ## Architecture
 TODO
 
